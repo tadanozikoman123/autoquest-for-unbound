@@ -1,0 +1,15 @@
+{
+  "id": "autoquestenhanced",
+  "name": "AutoQuestEnhanced",
+  "description": "Unbound API compatibility port of AutoQuestEnhanced.",
+  "authors": [
+    {
+      "name": "LycorisWave"
+    }
+  ],
+  "version": "1.0.1",
+  "unbound": {
+    "min": "1.0.0"
+  },
+  "main": "index.tsx"
+}

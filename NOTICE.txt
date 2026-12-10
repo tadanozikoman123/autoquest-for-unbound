@@ -1,0 +1,6 @@
+Original project: AutoQuestEnhanced
+Original author: LycorisWave
+Original source: https://github.com/LycorisWave/AutoQuestEnhanced
+The original source header states GPL-3.0.
+The class source is retained; the CommonJS export was changed to an ES module export.
+Unbound API compatibility is isolated in src/compat.ts.

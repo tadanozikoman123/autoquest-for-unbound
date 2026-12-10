@@ -1,0 +1,17 @@
+{
+  "name": "autoquestenhanced-unbound",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "ubd build",
+    "dev": "ubd dev",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@unbound-app/api": "latest",
+    "@unbound-app/cli": "latest",
+    "@types/bun": "latest",
+    "@types/react": "latest",
+    "react-native": "latest"
+  }
+}
