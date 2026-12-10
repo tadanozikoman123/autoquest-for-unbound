@@ -1,0 +1,6 @@
+{
+  "ENABLE_NOTIFY": "New quest notifications",
+  "ENABLE_NOTIFY_SUBTITLE": "Notify when a new quest becomes available.",
+  "KEEP_VIDEO_BACKGROUND": "Keep video quests running in background",
+  "KEEP_VIDEO_BACKGROUND_SUBTITLE": "Retain the original focus/visibility behavior where the runtime supports it."
+}

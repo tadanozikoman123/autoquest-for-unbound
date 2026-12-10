@@ -1,0 +1,6 @@
+{
+  "ENABLE_NOTIFY": "新しいクエストの通知",
+  "ENABLE_NOTIFY_SUBTITLE": "新しいクエストが利用可能になったときに通知します。",
+  "KEEP_VIDEO_BACKGROUND": "動画クエストをバックグラウンドで維持",
+  "KEEP_VIDEO_BACKGROUND_SUBTITLE": "実行環境が対応する場合、元のフォーカス・表示状態の処理を維持します。"
+}
